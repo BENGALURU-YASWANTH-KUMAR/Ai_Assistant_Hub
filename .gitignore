@@ -1,0 +1,114 @@
+﻿########################################
+# PYTHON / FLASK
+########################################
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.joblib
+*.cache/
+
+# Flask instance config
+instance/
+*.db
+
+# Environment variables
+.env
+.env.*
+*.secret
+*.key
+
+# Logs
+*.log
+
+########################################
+# MACHINE LEARNING + BIG DATA
+########################################
+
+# Very large training files
+*.csv
+*.tsv
+*.xlsx
+*.zip
+*.gz
+*.bz2
+*.h5
+*.hdf5
+*.dat
+
+# Specific dataset files (your project)
+training.1600000.processed.noemoticon.csv
+sentiment140.zip
+stemmed_tweets.csv
+Books.csv
+Ratings.csv
+data.csv
+emotions.csv
+output.csv
+
+# Large models
+*.model
+*.bin
+*.pt
+*.pth
+*.onnx
+*.sav
+
+########################################
+# PICKLE MODELS
+########################################
+*.pkl
+*.pickle
+*.joblib
+
+########################################
+# FRONTEND (REACT + VITE)
+########################################
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Local dev logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Vite cache
+.vite/
+
+########################################
+# EDITOR / OS FILES
+########################################
+
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Linux
+*~
+.cache/
